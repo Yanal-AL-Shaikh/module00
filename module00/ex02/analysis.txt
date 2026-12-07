@@ -1,0 +1,73 @@
+1. NOTICE PERIOD IN THE LEASE
+Article 6.1 — Notice given by the tenant: "The tenant may end the agreement at any
+time, subject to a notice period of THREE (3) MONTHS."
+Form required: "by recorded delivery with acknowledgement of receipt, by bailiff's
+notice, or delivered by hand against a signed receipt."
+(The lease mentions no reduced notice. Article L-210 of the Housing Code makes its
+provisions mandatory, so the lease cannot override a shorter notice period.)
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes
+- Reason(s):
+  a) Relocation by the employer: Lumio is moving its headquarters to Magrathea and
+     you are relocating for this job move (Art. L-213, 2°).
+  b) High-demand area: the flat is at 27 Towel Avenue, Light City, which is on the
+     appendix list of high-demand rental areas (Art. L-213, 1°).
+  Either reason alone is enough.
+- Reduced duration: ONE (1) month.
+- Article(s) of the Housing Code:
+  Article L-213 — Reduced notice
+  "The notice period is reduced to one month in the following cases:
+    1° the home is located in a high-demand rental area, as listed in
+       the appendix to this title;
+    2° the tenant gets a first job, is relocated by their employer,
+       loses their job, or finds a new job after losing one;
+    3° the tenant's state of health, certified by a doctor, justifies a
+       change of home;
+    4° the tenant receives a galactic solidarity allowance.
+
+  A tenant who claims a reduced notice period must state the reason in
+  their notice letter and provide proof of it when sending the letter.
+  Otherwise, the three-month notice period applies."
+  Condition: the letter must state the reason(s) and enclose proof (for example an
+  employer's relocation letter from Lumio, plus a note that Light City is on the
+  appendix list). Without them, the three-month period applies.
+  See also Art. L-212 (three months, "except in the cases provided for in Article L-213").
+
+3. EARLIEST DEPARTURE
+- Letter sent: today (7 December 2026)
+- Estimated receipt by the landlord: in 0 days if hand-delivered against a signed
+  receipt (7 December 2026). For recorded delivery, the documents give no delivery
+  time. The letter must be received by 11 December 2026 at the latest to keep a
+  departure of 11 January 2027.
+- Earliest possible departure: in one month from receipt. If received on 7 December
+  2026, the notice period ends on 7 January 2027 (about 4.5 weeks from today). Each
+  further day of delay in receipt pushes this date back by one day.
+- Compatible with the move in 5 weeks: yes
+- Explanation:
+  Art. L-214: "The notice period starts on the day the landlord RECEIVES the notice
+  letter", not the day you send it. With one month of notice (Art. L-213), receipt on
+  7 December 2026 gives an end date of 7 January 2027. Art. L-215 says the tenant
+  "only owes rent and charges for the duration of the notice period", so no rent is
+  due after that date. Your move around 11 January 2027 falls after the end of the
+  notice period, so you pay no extra rent. Even if the letter is received up to
+  4 days later (11 December), the notice still ends by 11 January.
+  Note: the Housing Code extract does not say how the "one month" is counted, so
+  I counted it date to date. Choose a delivery method with a proven receipt date
+  (hand delivery against a signed receipt, or recorded delivery with
+  acknowledgement of receipt), as Art. L-214 and lease Art. 6.1 require.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Art. 4.1 — Method of payment | "The tenant agrees to pay the rent exclusively by direct debit from their bank account" | Art. L-220 a): "requires the tenant to pay the rent by direct debit" |
+| Art. 4.2 — Late payment | "Any late payment will automatically incur a penalty equal to 10% of the rent, per week of delay." | Art. L-220 b): "provides for penalties or fines for late payment of rent or charges" |
+| Art. 7.3 — Insurance | "The tenant must insure the home exclusively with VOGON INSURANCE, exclusive partner of Vogsphere Lettings." | Art. L-220 d): "requires the tenant to take out insurance with an insurer chosen by the landlord" |
+| Art. 7.5 — Pets | "Keeping any pet whatsoever in the home is strictly forbidden." | Art. L-220 c): "forbids the tenant from keeping a pet, except for species classified as dangerous (in particular the Ravenous Bugblatter Beast of Traal)" |
+
+Consequence (Art. L-220): these clauses are "deemed unwritten" and have no effect;
+"the rest of the contract continues to apply."
+Additional point: Art. 6.1 (three months' notice) is not itself a forbidden clause,
+but under Art. L-210 it cannot be applied to your detriment where Art. L-213 gives
+you one month.
+The inventory clause (VIII) is not forbidden: it does not make the tenant pay for it.

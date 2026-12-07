@@ -1,0 +1,31 @@
+---MESSAGE 1 (Email for my boss)
+
+- Tool used: chatgpt
+- Original prompt:write me an email for my boss
+
+- Result:the AI  could not write the email right away and asked clarifying qustions about the main topic  purpose and desired tone (formal, friendly ,short and direct
+
+- Improved prompt: write professional yet friendly email to my manager, marke , asking about the upcoming move of our company , lumio to margrathea ask him about the exact date and time of the move, what each team member needa to prepare beforehand
+
+- Result:AI  immediately generated a complete polite  and well strctured email addressed to marek that clearly covered all.the requsted moving details without needing  any follow-up
+
+- What made the difference : providing spesifc context and clear intent upfront allowed the AI to generate a tailored ready to use email on the first try insted of asking for more details
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+---message 2 dinner idea 
+
+- Tool used:dinner idea 
+- Original prompt:dinner idea 
+- Result:AI could mot give a direcr answer and had ask clarifying qustion first-such as wether i wanted to cooke  at home or go to a resturent , how much time i had
+- Improved prompt:Suggest a quick dinner idea for my household of 4, including 2 children, that is easy to make in between unpacking moving boxes.
+- Result:The AI immediately recommended a specific, 25-minute, one-pan cheesy chicken wrap recipe scaled for 4 people, kid-friendly, and tailored to moving day with tips for minimal cleanup
+- What made the difference:Specifying the household size, the presence of children, and the time and cleanup constraints of moving day allowed the AI to skip follow-up questions and provide a practical, ready-to-cook recipe right away.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---message 3
+
+- Tool used:chatgpt
+- Original prompt:explain pensions
+- Result:The AI gave a detailed, adult-level explanation with tables, contribution examples, pension types, and local social security details, ending with follow-up options.
+- Improved prompt:Explain pensions simply to my 9-year-old child, who is asking why their grandmother doesn't work anymore.
+- Result:The AI switched to simple, age-appropriate language and a relatable story about Grandma, explaining saving up over time so she still has money for daily needs without working every day.
+- What made the difference:Specifying the target audience (a 9-year-old child) and the real-life situation (why Grandma stopped working) changed the tone and complexity from a technical financial guide into an easy story a child can understands
